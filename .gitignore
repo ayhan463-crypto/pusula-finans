@@ -44,3 +44,4 @@ next-env.d.ts
 backups/
 *.dump
 PUSULA-Yedekler.zip
+supabase/.temp/
